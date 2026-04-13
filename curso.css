@@ -1,0 +1,106 @@
+/* Course Page Styles */
+
+.video-container {
+    position: relative;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px 15px 0 0;
+    overflow: hidden;
+}
+
+.video-placeholder {
+    text-align: center;
+    padding: 2rem;
+}
+
+.video-container video {
+    width: 100%;
+    max-height: 500px;
+    background: #000;
+}
+
+/* Module Sidebar Items */
+.module-sidebar-list {
+    padding: 0 1rem;
+}
+
+.module-sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-bottom: 0.5rem;
+}
+
+.module-sidebar-item:hover {
+    background: #f1f5f9;
+}
+
+.module-sidebar-item.active {
+    background: #e0e7ff;
+    border-left: 3px solid var(--primary-color);
+}
+
+.module-sidebar-item.locked {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.module-sidebar-number {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.module-sidebar-info {
+    flex: 1;
+}
+
+.module-sidebar-info h6 {
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+.module-sidebar-status {
+    flex-shrink: 0;
+}
+
+/* Material Items */
+.material-item {
+    text-align: center;
+    padding: 1.5rem;
+    background: #f8fafc;
+    border-radius: 10px;
+    transition: var(--transition);
+}
+
+.material-item:hover {
+    background: #f1f5f9;
+    transform: translateY(-3px);
+}
+
+.material-item h6 {
+    margin: 0.75rem 0 0.25rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .video-container {
+        min-height: 250px;
+    }
+    
+    .video-placeholder h3 {
+        font-size: 1.25rem;
+    }
+}
